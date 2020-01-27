@@ -55,6 +55,7 @@ Aggregated events are "intelligent" handlers which take other events and merge t
  
 
 
+![System Architecture](Diagram1.svg)
 
  
 
